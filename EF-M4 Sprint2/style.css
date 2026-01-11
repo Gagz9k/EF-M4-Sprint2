@@ -1,0 +1,30 @@
+/* hero */
+.hero-buscador {
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.35),
+      rgba(0, 0, 0, 0.45)
+    ),
+    url("https://images.pexels.com/photos/6287528/pexels-photo-6287528.jpeg?auto=compress&cs=tinysrgb&w=1600")
+      center/cover no-repeat;
+  color: #fff;
+}
+
+.hero-buscador h1,
+.hero-buscador p {
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+/* Ercetas */
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+
+main {
+  background-color: #fafafa;
+}
+
+/* Generales */
+body {
+  background-color: #f5f5f5;
+}
